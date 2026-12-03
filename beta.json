@@ -1,55 +1,55 @@
 {
-  "version": "1.0.0-beta.4",
-  "notes": "## What's Changed\n* Feat/api pacing and notice UI by @meronmks in https://github.com/meronmks/vrc-social-manager/pull/296\n* Release v1.0.0-beta.4 by @github-actions[bot] in https://github.com/meronmks/vrc-social-manager/pull/297\n\n\n**Full Changelog**: https://github.com/meronmks/vrc-social-manager/compare/v1.0.0-beta.3...v1.0.0-beta.4",
-  "pub_date": "2026-11-27T10:18:51.620Z",
+  "version": "1.0.0-beta.5",
+  "notes": "## What's Changed\n* build(deps-dev): bump daisyui from 5.8.2 to 5.8.3 by @dependabot[bot] in https://github.com/meronmks/vrc-social-manager/pull/299\n* build(deps): bump i18next from 27.2.9 to 27.2.10 by @dependabot[bot] in https://github.com/meronmks/vrc-social-manager/pull/300\n* build(deps-dev): bump vite from 8.3.8 to 8.4.0 by @dependabot[bot] in https://github.com/meronmks/vrc-social-manager/pull/298\n* Fix/friends paging duplicates by @meronmks in https://github.com/meronmks/vrc-social-manager/pull/302\n* Release v1.0.0-beta.5 by @github-actions[bot] in https://github.com/meronmks/vrc-social-manager/pull/303\n\n\n**Full Changelog**: https://github.com/meronmks/vrc-social-manager/compare/v1.0.0-beta.4...v1.0.0-beta.5",
+  "pub_date": "2026-12-03T15:15:29.807Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWk04STh2Y3NVTTcxZm05MnNHMExmOE0rZU83ZWRUZTNCcnlwUGFSNHVESE9kK21rcVVCOE9oaUhYZFgwZk44TWVHalQrVXNhRmxZQkIzeG1TSHFNWUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0MzkwCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4wLWJldGEuNAowNUdLR1c3TU1sR0Z2eFA3amVycEpFZzlNNnZJbXY4NXcvcVBPTHUyUjVXUE9MWHI0dC9xNzZ0TVRHQVk3bnN4MTFIQTg5ZDJCWlJjOFA5ZlRUQXBBQT09Cg==",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799973845"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWklWMktJM3RmTFRqcWZXQWkrK2ZseldjZjFydUIremVJTGhQNlZHT0FPbWs5MnpSVXN3RFhyK055YzJNeWJZcWpHMGc4K3p5bnBiWHI5SnlubThOT0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNTc5CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4wLWJldGEuNQo0cDJNVFpvbXppcGdUQXhVaktIdkhjNjRBOUUwdDZrdjJxQnN1b1E5VTNhRkU2aFRYL3FFeW9mdW00REdSZUFnQWJzSWRNOFNobGhtUVRrSkFnNElDQT09Cg==",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827712044"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWk04STh2Y3NVTTcxZm05MnNHMExmOE0rZU83ZWRUZTNCcnlwUGFSNHVESE9kK21rcVVCOE9oaUhYZFgwZk44TWVHalQrVXNhRmxZQkIzeG1TSHFNWUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0MzkwCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4wLWJldGEuNAowNUdLR1c3TU1sR0Z2eFA3amVycEpFZzlNNnZJbXY4NXcvcVBPTHUyUjVXUE9MWHI0dC9xNzZ0TVRHQVk3bnN4MTFIQTg5ZDJCWlJjOFA5ZlRUQXBBQT09Cg==",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799973845"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWklWMktJM3RmTFRqcWZXQWkrK2ZseldjZjFydUIremVJTGhQNlZHT0FPbWs5MnpSVXN3RFhyK055YzJNeWJZcWpHMGc4K3p5bnBiWHI5SnlubThOT0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNTc5CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC4wLWJldGEuNQo0cDJNVFpvbXppcGdUQXhVaktIdkhjNjRBOUUwdDZrdjJxQnN1b1E5VTNhRkU2aFRYL3FFeW9mdW00REdSZUFnQWJzSWRNOFNobGhtUVRrSkFnNElDQT09Cg==",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827712044"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWko5VnFwY2p2VGtIT1NqOXBQRFE1ZWk1VG9ZQityTjY0Qk1xNDc4ZkZLNG1ZeGVod0s0bExCd2MrNzBiTHNkTThBR3ArSW56VzRYTnZUZVAvOEdtR3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0MzkwCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNF9hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuMC1iZXRhLjQKdzZnNlB3TjlFZVF6QlJROFlpRlgvMEgyYk02M1l1eVp0bkVkTGNObE1mbE1YTGdGUS9TKzIyMkhuVTcrZE9ySFI4bDRVZ2ZOcVlUVEdESUx2K2NMQXc9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799973716"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkR6amd1VTZ2cWJoVWR1MEdEdlYxUzY0ZndTY0QyVU05Z2RoKzZpaXNaMzNDUlliQi8wR0Y3Q1pHaDhEc0Z3UzRJUG4wRWpBYm5LWUhEZmp0UFVHK1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNTc5CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNV9hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuMC1iZXRhLjUKbU53WEc2ZTJyMExjdzJsb2F4ZHR1ZUp3alNSWVJsTkw4dm9ST3NPTXJOdE05SDRaa2tUbFZMazJhNllxVXBuZXdSVWp2VzBqZXd2YXZLRk00RUx5RHc9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827711828"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkRDNEd1U3E2R0hvZlM5TlVTTXJoTGlRWkJSTXQ4UVBqVDR2OEQzRTdiazV5WU1qeDJXK0pyb01wcFB6MnJYbTlsbTdkRThkc3U1czRzZWtmZ3I0RXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0MzkwCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLTEuMC4wLWJldGEuNC0xLng4Nl82NC5ycG0JdmVyc2lvbjoxLjAuMC1iZXRhLjQKNURNVFpWSEgvTDlEV2lwaVZYVzdJaUc1enJBb0phUjNuRmMwQ3ZDTHhxdnIxd3dIOU9IUFpzdGY5cHF6UXIwZUM2aC9OOWsvbXdSWllpaG5EYnNjQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799973758"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkt2WUQ0TkRIK3VoQXFGazRnMzQyOHJCQkEvSkZnaWJlMVp1S0U4TkpvSGRzY0VUZTVIRldtWG1VdXYzMElmdSthZyt4eTRFUnB2RlR0c3MwcWNteXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNTc5CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLTEuMC4wLWJldGEuNS0xLng4Nl82NC5ycG0JdmVyc2lvbjoxLjAuMC1iZXRhLjUKLytvNFhZYmRFNlRzeXlxU0VaTzI4Tnc3Rmw3K1FZeS9DTkVVRXM1Y2YyT3psNEc2WGY2aksvS0R0OGVNeC8zdmZGS3V0aUpkbHVLQ2tJWExNNEY2REE9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827711940"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkF2QUV4Nk15Tm9QOWRqQU4ybThhRHEzbUZDV1FXbnRDN25GQ3pZMDRkZU5vYStPajg0YzBGQWFkUmg1dTZHMTlXOEEzTFM2dXcxcVdnK3RxR2VVZ3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NTMyCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS40CmJHRDJnU1E2UE4vem9qaFc1ZmtRa0t6MDdIVHFFTHNvMGRFOFJtSStPWXpnS1NobkxLdnBtZjYzN2ZYaGFJMlZjNThVOGplYmEvakpDMEFnN1NRUUFRPT0K",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799981729"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWk1aSk9sNnZYK3BJQjBoeXJGYTFHeGJNUmtVZGFZMjkxeHJzNXdyOFVRVjNhR2piZDk0R29uY1l3amJMWWNGMjdkZW5sN0tRU2RxYTBwVEo5ZkNkL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNzc3CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS41CnB2b1E4SERITDRDbUFXVzI3N3JkLy9EQXpNWFZPYWF2WUtpSGRBMWtLTkJac0xZQzZGUVJiaUpnbjJCbHdPZTN6VXBxQUxrR3c1T0h3dXRSMW84YkNRPT0K",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827722786"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkF2QUV4Nk15Tm9QOWRqQU4ybThhRHEzbUZDV1FXbnRDN25GQ3pZMDRkZU5vYStPajg0YzBGQWFkUmg1dTZHMTlXOEEzTFM2dXcxcVdnK3RxR2VVZ3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NTMyCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS40CmJHRDJnU1E2UE4vem9qaFc1ZmtRa0t6MDdIVHFFTHNvMGRFOFJtSStPWXpnS1NobkxLdnBtZjYzN2ZYaGFJMlZjNThVOGplYmEvakpDMEFnN1NRUUFRPT0K",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799981729"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWk1aSk9sNnZYK3BJQjBoeXJGYTFHeGJNUmtVZGFZMjkxeHJzNXdyOFVRVjNhR2piZDk0R29uY1l3amJMWWNGMjdkZW5sN0tRU2RxYTBwVEo5ZkNkL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwNzc3CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyXzEuMC4wLWJldGEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAtYmV0YS41CnB2b1E4SERITDRDbUFXVzI3N3JkLy9EQXpNWFZPYWF2WUtpSGRBMWtLTkJac0xZQzZGUVJiaUpnbjJCbHdPZTN6VXBxQUxrR3c1T0h3dXRSMW84YkNRPT0K",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827722786"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     },
     "darwin-universal-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkhNSXorc0NyQlBOUStXZW9xL1N5Mm5nNVdWa2p0UnFSOVJwUFRENjFNVmh6dFI1alJMc2JkaHYraHFlemZpTXY3OGVnK3BJOHVDdjl1VnhBVjgrL2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc0NzI2CWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjQKOGpEVzhNQlUwQ2NLekFCWVh6R0FKc1RYOXF1RVZkODhBSmZCSnoxazhsRlY0Y0p5WjBUZE9qY0pYWTRwWWJCd2N2YnlwU2ZPUVZXOVV1M0o1NjBaQ0E9PQo=",
-      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/799993572"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWm9EQ3RrbXhmWkNYcmhiQ2J3WGNWd0NLcDlXTVJEaktDbVBMa0paeGxZTGNoc1hETEFack55bFZ0c2kvSklYUUZwWG16WlB5Q0tpL1pNTUIwM01OdjNCZWo1N1hLWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwOTIzCWZpbGU6dnJjLXNvY2lhbC1tYW5hZ2VyLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMC1iZXRhLjUKNTlEenNDdXdyb3VZUkhwTktrd01TKzRXZ2N5TERDNGtOSDdBMWVUbGNGeTltUnRaRDJGUmR1YzlOODNteEVZSlhEd1l2c1pQZWdiTDIwL0ZOOXVqQ0E9PQo=",
+      "url": "https://api.github.com/repos/meronmks/vrc-social-manager/releases/assets/827732252"
     }
   }
 }
