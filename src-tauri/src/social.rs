@@ -401,7 +401,9 @@ pub async fn social_switch(app: tauri::AppHandle, id: String) -> Result<Value, S
         log::warn!("保存された認証情報が別のアカウントのもの、または期限切れでした");
         return Err("http:401".into());
     }
-    activate(&app, session, user, Some(&id), None)
+    let account = activate(&app, session, user, Some(&id), None)?;
+    log::info!("保存済みのセッションでアカウントを切り替えました");
+    Ok(account)
 }
 
 #[tauri::command]
@@ -439,6 +441,7 @@ pub async fn social_login(
             .find(|m| methods.iter().any(|v| v == *m))
             .ok_or("unsupported")?
             .to_string();
+        log::info!("二段階認証（{method}）の入力を待っています");
         *pending = Some(Challenge {
             session,
             target,
@@ -448,7 +451,9 @@ pub async fn social_login(
         });
         return Ok(json!({"method":method}));
     }
-    activate(&app, session, user, target.as_deref(), Some(&login_id))
+    let account = activate(&app, session, user, target.as_deref(), Some(&login_id))?;
+    log::info!("ログインしました");
+    Ok(account)
 }
 
 #[tauri::command]
@@ -475,13 +480,15 @@ pub async fn social_otp(app: tauri::AppHandle, code: String) -> Result<Value, St
     }
     let c = pending.take().ok_or("expired")?;
     let user = json_body(c.session.client.get(format!("{API}/auth/user"))).await?;
-    activate(
+    let account = activate(
         &app,
         c.session,
         user,
         c.target.as_deref(),
         Some(&c.login_id),
-    )
+    )?;
+    log::info!("二段階認証を完了し、ログインしました");
+    Ok(account)
 }
 
 #[tauri::command]
@@ -541,6 +548,7 @@ pub async fn social_logout(app: tauri::AppHandle, id: String) -> Result<(), Stri
         .clear();
     store.delete(format!("favorite-group-{id}"));
     store.delete(format!("show-all-friends-{id}"));
+    log::info!("ログアウトしました（残りのアカウント {} 件）", remaining.len());
     Ok(())
 }
 

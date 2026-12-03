@@ -81,6 +81,15 @@ pub async fn check_app_update(
         .check()
         .await
         .map_err(fail("確認"))?;
+    let channel = if beta { "ベータ" } else { "安定版" };
+    match &update {
+        Some(update) => log::info!(
+            "更新を確認しました（{channel}）: v{} が利用できます（現在 v{}）",
+            update.version,
+            update.current_version
+        ),
+        None => log::info!("更新を確認しました（{channel}）: 最新です"),
+    }
     let info = update.as_ref().map(|update| AppUpdate {
         current_version: update.current_version.clone(),
         version: update.version.clone(),
@@ -99,6 +108,7 @@ pub async fn install_app_update(
 ) -> Result<(), String> {
     // 失敗時に再試行できるよう、保持している更新は消費せず複製して使う。
     let update = pending.slot().clone().ok_or("not-found")?;
+    log::info!("v{} の更新をダウンロードしてインストールします", update.version);
     update
         .download_and_install(|_, _| {}, || {})
         .await

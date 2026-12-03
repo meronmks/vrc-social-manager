@@ -154,6 +154,13 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       const detail = details.current.get(p.id);
       return detail && detail.version > started ? { ...p, ...detail.person } : p;
     };
+    const startedAt = Date.now();
+    // 取得結果の件数と、更新開始からの経過秒数を info ログに残す。
+    function report(message: string) {
+      if (!live) return;
+      const seconds = ((Date.now() - startedAt) / 1000).toFixed(1);
+      void logging.info(`${message}（${seconds} 秒）`).catch(() => {});
+    }
     const completed = new Set<Source>();
     function phase(key: Source, state: Phase) {
       if (!live) return;
@@ -312,6 +319,10 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         for (const id of Object.keys(current)) current[id] = newer(current[id]);
         setFriends(current);
         phase("friends", "ready");
+        const people = Object.values(current);
+        report(
+          `フレンド一覧を取得しました: ゲーム内 ${people.filter((p) => p.online).length} 人 / 全 ${people.length} 人`,
+        );
       } catch (e) {
         fail("friends", e, "フレンド一覧を更新できませんでした", "Could not refresh friends");
       }
@@ -321,6 +332,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         if (stopped) throw stopped;
         if (incomplete) throw new Error("取得できなかったインスタンスがあります（個々の原因は直前の警告を参照）");
         phase("places", "ready");
+        report(`自分とフレンドのいるインスタンス情報を取得しました: ${seen.size} 件`);
       } catch (e) {
         fail("places", e, "一部のインスタンスを取得できませんでした", "Some instances could not be loaded");
       }
@@ -345,6 +357,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         if (!live) return;
         setFavorites(entries);
         phase("favorites", "ready");
+        report(`お気に入りを取得しました: ${entries.length} 件（グループ ${slots.length} 件）`);
       } catch (e) {
         fail("favorites", e, "お気に入りを取得できませんでした", "Could not load favorites");
       }
@@ -365,6 +378,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         setPlaces((prev) => ({ ...prev, ...entries }));
         setMembers(Object.keys(entries));
         phase("members", "ready");
+        report(`所属グループのインスタンスを取得しました: ${Object.keys(entries).length} 件`);
         for (const [location, raw] of Object.entries(entries)) {
           if (!live) return;
           await attachGroupName(location, raw);
