@@ -768,6 +768,11 @@ async fn fetch(account: String, resource: Resource) -> Outcome<Value> {
             let Value::Array(rows) = page else {
                 return Err("invalid".into());
             };
+            // ページングの重なり・欠けを後から追えるよう、要求と応答の件数を残す。
+            log::debug!(
+                "フレンド一覧 offline={offline} offset={offset} n={n}: {} 件",
+                rows.len()
+            );
             return rows
                 .into_iter()
                 .map(visible_person)

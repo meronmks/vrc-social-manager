@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { logging } from "./logging";
 import { userDataStore } from "./userDataStore";
 import {
   destination,
@@ -28,6 +29,8 @@ export const viewSources = {
 export type ViewKey = keyof typeof viewSources;
 type Source = "friends" | "favorites" | "members" | "places";
 type Places = Record<string, Place>;
+// 取得済みの項目だけのページがこの回数続いたら、一覧の終わりとみなして取得を打ち切る。
+const MAX_REPEATED_PAGES = 3;
 const loadingPhases: Record<Source, Phase> = {
   friends: "loading",
   favorites: "loading",
@@ -170,7 +173,11 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       callbacks.current.notify(ja, en, true, e);
       if (isExpired(e)) callbacks.current.expire();
     }
+    // 空のページが返るまで offset を進めて取得する。
+    // VRChat の一覧は取得中にも並びが変わるため、前のページと重なったページ（全員取得済み）も起こりうる。
+    // その場合は読み飛ばして続け、取得済みだけのページが続くとき（offset が無視されているなど）は打ち切る。
     async function pages<T>(
+      label: string,
       fetch: (offset: number) => Promise<T[]>,
       key: (row: T) => string,
       onPage?: (page: T[]) => void,
@@ -178,12 +185,20 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       const all: T[] = [];
       const seen = new Set<string>();
       let offset = 0;
+      let repeated = 0;
       while (live) {
         const page = await fetch(offset);
         if (!live || !page.length) break;
         offset += page.length;
         const fresh = page.filter((row) => !seen.has(key(row)));
-        if (!fresh.length) throw new Error("一覧の続きが取得できませんでした");
+        if (!fresh.length) {
+          if (++repeated < MAX_REPEATED_PAGES) continue;
+          void logging
+            .warn(`${label}: 取得済みの項目だけのページが続いたため、offset ${offset} で取得を打ち切りました`)
+            .catch(() => {});
+          break;
+        }
+        repeated = 0;
         fresh.forEach((row) => seen.add(key(row)));
         all.push(...fresh);
         onPage?.(fresh);
@@ -287,6 +302,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         };
         for (const offline of [false, true]) {
           await pages(
+            offline ? "オフラインのフレンド一覧" : "オンラインのフレンド一覧",
             (offset) => request(account, { kind: "friends", offset, n, offline }),
             (p) => p.id,
             (page) => merge(page, offline),
@@ -322,6 +338,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         setGroup(next);
         if (next && next !== saved) saveFavoriteGroup(next);
         const entries = await pages(
+          "お気に入り一覧",
           (offset) => request(account, { kind: "favorites", offset }),
           (f) => f.favoriteId,
         );
