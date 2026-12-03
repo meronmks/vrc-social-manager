@@ -114,6 +114,14 @@ pub fn run() {
                     .build(),
             )?;
 
+            // 問い合わせ時にどの版・環境のログかを判別できるよう、起動時に残す。
+            log::info!(
+                "VRC Social Manager v{} を起動しました（{} {}）",
+                app.package_info().version,
+                std::env::consts::OS,
+                std::env::consts::ARCH
+            );
+
             let store = app.store("store.json")?;
             account_migration::migrate(&store)?;
             preferences::apply_cache_limits(app.handle());
@@ -133,6 +141,7 @@ pub fn run() {
         })
         .on_window_event(|window, event| match event {
             WindowEvent::CloseRequested { .. } => {
+                log::info!("アプリを終了します");
                 let app = window.app_handle();
                 social::save_active(app);
                 let store = app.store("store.json").unwrap();

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { logging } from "./logging";
 import { userDataStore } from "./userDataStore";
 import {
   destination,
@@ -28,6 +29,8 @@ export const viewSources = {
 export type ViewKey = keyof typeof viewSources;
 type Source = "friends" | "favorites" | "members" | "places";
 type Places = Record<string, Place>;
+// 取得済みの項目だけのページがこの回数続いたら、一覧の終わりとみなして取得を打ち切る。
+const MAX_REPEATED_PAGES = 3;
 const loadingPhases: Record<Source, Phase> = {
   friends: "loading",
   favorites: "loading",
@@ -151,6 +154,13 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       const detail = details.current.get(p.id);
       return detail && detail.version > started ? { ...p, ...detail.person } : p;
     };
+    const startedAt = Date.now();
+    // 取得結果の件数と、更新開始からの経過秒数を info ログに残す。
+    function report(message: string) {
+      if (!live) return;
+      const seconds = ((Date.now() - startedAt) / 1000).toFixed(1);
+      void logging.info(`${message}（${seconds} 秒）`).catch(() => {});
+    }
     const completed = new Set<Source>();
     function phase(key: Source, state: Phase) {
       if (!live) return;
@@ -170,7 +180,11 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       callbacks.current.notify(ja, en, true, e);
       if (isExpired(e)) callbacks.current.expire();
     }
+    // 空のページが返るまで offset を進めて取得する。
+    // VRChat の一覧は取得中にも並びが変わるため、前のページと重なったページ（全員取得済み）も起こりうる。
+    // その場合は読み飛ばして続け、取得済みだけのページが続くとき（offset が無視されているなど）は打ち切る。
     async function pages<T>(
+      label: string,
       fetch: (offset: number) => Promise<T[]>,
       key: (row: T) => string,
       onPage?: (page: T[]) => void,
@@ -178,12 +192,20 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
       const all: T[] = [];
       const seen = new Set<string>();
       let offset = 0;
+      let repeated = 0;
       while (live) {
         const page = await fetch(offset);
         if (!live || !page.length) break;
         offset += page.length;
         const fresh = page.filter((row) => !seen.has(key(row)));
-        if (!fresh.length) throw new Error("一覧の続きが取得できませんでした");
+        if (!fresh.length) {
+          if (++repeated < MAX_REPEATED_PAGES) continue;
+          void logging
+            .warn(`${label}: 取得済みの項目だけのページが続いたため、offset ${offset} で取得を打ち切りました`)
+            .catch(() => {});
+          break;
+        }
+        repeated = 0;
         fresh.forEach((row) => seen.add(key(row)));
         all.push(...fresh);
         onPage?.(fresh);
@@ -287,6 +309,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         };
         for (const offline of [false, true]) {
           await pages(
+            offline ? "オフラインのフレンド一覧" : "オンラインのフレンド一覧",
             (offset) => request(account, { kind: "friends", offset, n, offline }),
             (p) => p.id,
             (page) => merge(page, offline),
@@ -296,6 +319,10 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         for (const id of Object.keys(current)) current[id] = newer(current[id]);
         setFriends(current);
         phase("friends", "ready");
+        const people = Object.values(current);
+        report(
+          `フレンド一覧を取得しました: ゲーム内 ${people.filter((p) => p.online).length} 人 / 全 ${people.length} 人`,
+        );
       } catch (e) {
         fail("friends", e, "フレンド一覧を更新できませんでした", "Could not refresh friends");
       }
@@ -305,6 +332,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         if (stopped) throw stopped;
         if (incomplete) throw new Error("取得できなかったインスタンスがあります（個々の原因は直前の警告を参照）");
         phase("places", "ready");
+        report(`自分とフレンドのいるインスタンス情報を取得しました: ${seen.size} 件`);
       } catch (e) {
         fail("places", e, "一部のインスタンスを取得できませんでした", "Some instances could not be loaded");
       }
@@ -322,12 +350,14 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         setGroup(next);
         if (next && next !== saved) saveFavoriteGroup(next);
         const entries = await pages(
+          "お気に入り一覧",
           (offset) => request(account, { kind: "favorites", offset }),
           (f) => f.favoriteId,
         );
         if (!live) return;
         setFavorites(entries);
         phase("favorites", "ready");
+        report(`お気に入りを取得しました: ${entries.length} 件（グループ ${slots.length} 件）`);
       } catch (e) {
         fail("favorites", e, "お気に入りを取得できませんでした", "Could not load favorites");
       }
@@ -348,6 +378,7 @@ export function useSocialData(account: string, notify: Notify, expire: () => voi
         setPlaces((prev) => ({ ...prev, ...entries }));
         setMembers(Object.keys(entries));
         phase("members", "ready");
+        report(`所属グループのインスタンスを取得しました: ${Object.keys(entries).length} 件`);
         for (const [location, raw] of Object.entries(entries)) {
           if (!live) return;
           await attachGroupName(location, raw);
