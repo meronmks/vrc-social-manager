@@ -17,7 +17,7 @@
     "@tauri-apps/api": "^2.12.5",
     "@tauri-apps/plugin-log": "^2.10.2",
     "@tauri-apps/plugin-shell": "^2.6.0",
-    "i18next": "^27.2.10",
+    "i18next": "^27.2.11",
     "i18next-browser-languagedetector": "^8.3.1",
     "react": "^19.3.1",
     "react-call": "^2.0.2",
