@@ -25,7 +25,7 @@
     "react-i18next": "^18.0.3",
     "react-icons": "^5.7.0",
     "react-markdown": "^10.1.0",
-    "react-router": "^8.5.4",
+    "react-router": "^8.5.5",
     "react-toastify": "^11.2.0",
     "react-virtuoso": "^4.18.26",
     "remark-gfm": "^4.0.1",
